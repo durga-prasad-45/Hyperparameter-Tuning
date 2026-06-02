@@ -294,19 +294,6 @@ For multiclass datasets such as Iris and Wine:
 
 
 
----
-
-## Author
-
-**Durga Prasad**
-
-GitHub:
-
-:contentReference[oaicite:0]{index=0}
-
-Project Repository:
-
-:contentReference[oaicite:1]{index=1}
 
 ---
 
