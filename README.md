@@ -287,6 +287,10 @@ For multiclass datasets such as Iris and Wine:
 ### Home Page
 
 <img width="1440" height="813" alt="Screenshot 2026-06-02 at 4 04 54 PM" src="https://github.com/user-attachments/assets/65eeeb6b-3cbf-4d86-8565-ee9de4a32d7c" />
+<img width="1440" height="818" alt="Screenshot 2026-06-02 at 4 05 33 PM" src="https://github.com/user-attachments/assets/e61d9768-de54-4adc-82a0-da23a440d57e" />
+![Uploading Screenshot 2026-06-02 at 4.05.52 PM.png…]()
+
+
 
 
 ---
