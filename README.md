@@ -286,7 +286,8 @@ For multiclass datasets such as Iris and Wine:
 
 ### Home Page
 
-_Add project screenshots here._
+<img width="1440" height="813" alt="Screenshot 2026-06-02 at 4 04 54 PM" src="https://github.com/user-attachments/assets/65eeeb6b-3cbf-4d86-8565-ee9de4a32d7c" />
+
 
 ---
 
